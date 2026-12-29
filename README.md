@@ -2,7 +2,9 @@
 
 **PyTorch · INT8 · Model pruning** &nbsp; / &nbsp; NCKU coursework
 
-Two measurements tell different stories. A pruned image classifier recovered its accuracy after fine-tuning. A smaller racing policy saved storage but ran more slowly on the target CPU.
+I evaluated compression on two tasks with different success criteria. On CIFAR-10, a pruned ResNet-50 recovered baseline accuracy with **84.23% fewer parameters**. In autonomous racing, INT8 training reduced weight storage by **72.38%**, but the smaller policies had higher tail latency on our CPU.
+
+The analysis below compares three racing policies across **3,000 final simulation runs** and tracks classifier accuracy through pruning and fine-tuning.
 
 ## 01 &nbsp; Autonomous racing | Team project
 
