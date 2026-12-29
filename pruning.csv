@@ -1,0 +1,4 @@
+stage,parameters,correct,total
+Before pruning,23513162,9013,10000
+Pruned,3707564,3458,10000
+Fine-tuned,3707564,9023,10000
