@@ -1,0 +1,4 @@
+model,weight_bytes,completed,runs,lap_seconds,p95_fast_us,p95_launch_us
+Pruned FP32,9152,922,1000,30.57,5.1,5.9
+PTQ INT8,2528,899,1000,30.58,6.8,6.3
+QAT INT8,2528,895,1000,30.59,9.2,8.0
