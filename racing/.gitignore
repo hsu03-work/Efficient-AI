@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+retrained/
+runs/
+*.npz
+*.onnx
+*.pt
+*.pth
+*.tar.gz
+*.zip
+PRUNED_NEW_rz20/

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 404" role="img">
+<title>QAT development scores for the fast and launch actors</title>
+<rect width="960" height="404" fill="#f6f8fa" rx="12"/>
+<g font-family="system-ui, sans-serif">
+<text x="32" y="40" fill="#102c40" font-size="24" font-weight="700" text-anchor="start">Matching the FP32 driver</text>
+<text x="32" y="68" fill="#526779" font-size="15" font-weight="400" text-anchor="start">Development score = RMSE + 0.25 × MAE    /    Lower is better</text>
+<text x="926" y="40" fill="#526779" font-size="14" font-weight="650" text-anchor="end">100 EPOCHS</text>
+<text x="82" y="112" fill="#006c70" font-size="19" font-weight="650" text-anchor="start">Fast actor</text>
+<text x="456" y="112" fill="#213b50" font-size="15" font-weight="500" text-anchor="end">Selected epoch 73</text>
+<rect x="307" y="130" width="150" height="184" fill="#e5ebf1"/>
+<text x="72" y="319.0" fill="#526779" font-size="13" font-weight="400" text-anchor="end">0.02</text>
+<path d="M82 314.0 L457 314.0" stroke="#d8e1e7"/>
+<text x="72" y="266.42857200000003" fill="#526779" font-size="13" font-weight="400" text-anchor="end">0.04</text>
+<path d="M82 261.42857200000003 L457 261.42857200000003" stroke="#d8e1e7"/>
+<text x="72" y="213.857144" fill="#526779" font-size="13" font-weight="400" text-anchor="end">0.06</text>
+<path d="M82 208.857144 L457 208.857144" stroke="#d8e1e7"/>
+<text x="72" y="161.285716" fill="#526779" font-size="13" font-weight="400" text-anchor="end">0.08</text>
+<path d="M82 156.285716 L457 156.285716" stroke="#d8e1e7"/>
+<text x="82.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<text x="157.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">20</text>
+<text x="232.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">40</text>
+<text x="307.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">60</text>
+<text x="382.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">80</text>
+<text x="457.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">100</text>
+<polyline points="82.0,200.3 85.8,235.3 89.5,255.8 93.2,238.6 97.0,248.9 100.8,194.1 104.5,239.0 108.2,238.4 112.0,203.1 115.8,227.5 119.5,237.2 123.2,228.4 127.0,213.5 130.8,211.1 134.5,202.3 138.2,214.3 142.0,224.8 145.8,228.3 149.5,238.5 153.2,242.5 157.0,207.1 160.8,240.8 164.5,184.8 168.2,231.1 172.0,219.8 175.8,223.7 179.5,224.9 183.2,176.4 187.0,226.0 190.8,144.2 194.5,216.9 198.2,234.2 202.0,223.1 205.8,248.2 209.5,226.2 213.2,244.1 217.0,242.4 220.8,249.7 224.5,218.8 228.2,246.7 232.0,213.5 235.8,235.8 239.5,235.7 243.2,252.0 247.0,242.6 250.8,214.2 254.5,258.0 258.2,217.4 262.0,238.3 265.8,229.7 269.5,252.9 273.2,215.5 277.0,220.2 280.8,233.7 284.5,221.3 288.2,201.4 292.0,233.0 295.8,245.2 299.5,224.6 303.2,241.4 307.0,245.1 310.8,263.6 314.5,262.5 318.2,261.3 322.0,264.7 325.8,261.4 329.5,264.4 333.2,264.3 337.0,264.6 340.8,265.5 344.5,264.3 348.2,263.0 352.0,263.7 355.8,267.8 359.5,263.4 363.2,265.6 367.0,263.7 370.8,263.8 374.5,261.6 378.2,264.1 382.0,261.8 385.8,262.8 389.5,261.9 393.2,262.3 397.0,263.2 400.8,262.2 404.5,261.2 408.2,260.6 412.0,261.1 415.8,261.6 419.5,262.0 423.2,263.9 427.0,263.5 430.8,262.9 434.5,263.1 438.2,263.9 442.0,262.9 445.8,262.7 449.5,262.8 453.2,262.7 457.0,263.5" stroke="#006c70" fill="none" stroke-linejoin="round" stroke-width="2.3"/>
+<circle cx="355.75" cy="267.75346725434065" r="5" fill="#006c70" stroke="white" stroke-width="2"/>
+<text x="551" y="112" fill="#7244b3" font-size="19" font-weight="650" text-anchor="start">Launch actor</text>
+<text x="925" y="112" fill="#213b50" font-size="15" font-weight="500" text-anchor="end">Selected epoch 64</text>
+<rect x="776" y="130" width="150" height="184" fill="#e5ebf1"/>
+<text x="541" y="319.0" fill="#526779" font-size="13" font-weight="400" text-anchor="end">0.02</text>
+<path d="M551 314.0 L926 314.0" stroke="#d8e1e7"/>
+<text x="541" y="266.42857200000003" fill="#526779" font-size="13" font-weight="400" text-anchor="end">0.04</text>
+<path d="M551 261.42857200000003 L926 261.42857200000003" stroke="#d8e1e7"/>
+<text x="541" y="213.857144" fill="#526779" font-size="13" font-weight="400" text-anchor="end">0.06</text>
+<path d="M551 208.857144 L926 208.857144" stroke="#d8e1e7"/>
+<text x="541" y="161.285716" fill="#526779" font-size="13" font-weight="400" text-anchor="end">0.08</text>
+<path d="M551 156.285716 L926 156.285716" stroke="#d8e1e7"/>
+<text x="551.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<text x="626.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">20</text>
+<text x="701.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">40</text>
+<text x="776.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">60</text>
+<text x="851.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">80</text>
+<text x="926.0" y="337" fill="#526779" font-size="13" font-weight="400" text-anchor="middle">100</text>
+<polyline points="551.0,255.6 554.8,261.0 558.5,256.6 562.2,285.4 566.0,287.7 569.8,244.8 573.5,260.7 577.2,268.1 581.0,278.6 584.8,243.9 588.5,269.8 592.2,240.0 596.0,219.4 599.8,278.9 603.5,223.8 607.2,283.1 611.0,286.0 614.8,281.2 618.5,251.2 622.2,281.4 626.0,264.6 629.8,260.3 633.5,249.7 637.2,259.7 641.0,279.0 644.8,149.9 648.5,164.2 652.2,260.3 656.0,250.4 659.8,233.0 663.5,261.3 667.2,276.9 671.0,267.4 674.8,288.8 678.5,252.9 682.2,252.6 686.0,174.9 689.8,271.9 693.5,274.9 697.2,261.5 701.0,257.2 704.8,186.8 708.5,286.0 712.2,276.1 716.0,278.1 719.8,284.4 723.5,283.6 727.2,278.5 731.0,282.2 734.8,272.8 738.5,282.3 742.2,280.3 746.0,284.6 749.8,277.8 753.5,269.9 757.2,283.1 761.0,289.8 764.8,280.6 768.5,279.4 772.2,283.2 776.0,287.1 779.8,293.6 783.5,291.3 787.2,293.7 791.0,295.8 794.8,295.1 798.5,293.8 802.2,293.4 806.0,293.8 809.8,293.9 813.5,292.3 817.2,292.9 821.0,290.9 824.8,293.1 828.5,293.1 832.2,292.2 836.0,292.0 839.8,292.4 843.5,292.2 847.2,292.2 851.0,292.5 854.8,292.3 858.5,293.4 862.2,293.4 866.0,294.2 869.8,293.9 873.5,293.7 877.2,293.3 881.0,293.4 884.8,293.2 888.5,293.4 892.2,293.8 896.0,293.6 899.8,294.3 903.5,293.5 907.2,293.8 911.0,293.7 914.8,293.7 918.5,293.3 922.2,294.1 926.0,293.7" stroke="#7244b3" fill="none" stroke-linejoin="round" stroke-width="2.3"/>
+<circle cx="791.0" cy="295.83090721815825" r="5" fill="#7244b3" stroke="white" stroke-width="2"/>
+<path d="M32 355 L926 355" stroke="#d8e1e7"/>
+<text x="32" y="383" fill="#526779" font-size="15" font-weight="400" text-anchor="start">Epoch 0 = initial quantization. Shading marks the phase with frozen weight codes after epoch 60.</text>
+</g></svg>
